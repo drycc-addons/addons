@@ -197,7 +197,7 @@ useIstioLabels: true
 ## @param image.debug Enable OpenSearch image debug mode
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/opensearch
   tag: "3.0"
   digest: ""
@@ -2818,7 +2818,7 @@ volumePermissions:
   ## @param volumePermissions.image.pullSecrets Init container volume-permissions image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: "bookworm"
     digest: ""
@@ -2919,7 +2919,7 @@ dashboards:
   ## @param dashboards.image.debug Enable OpenSearch Dashboards image debug mode
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/opensearch-dashboards
     tag: "3.0"
     digest: ""
@@ -3583,7 +3583,7 @@ snapshots:
   ## @param snapshots.image.debug Enable OpenSearch Snapshots image debug mode
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/opensearch
     tag: "3.0"
     digest: ""

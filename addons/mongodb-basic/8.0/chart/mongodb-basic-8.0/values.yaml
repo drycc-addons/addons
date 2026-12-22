@@ -104,7 +104,7 @@ diagnosticMode:
 ## @param image.debug Set to true if you would like to see extra information on logs
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/mongodb
   tag: "8.0"
   digest: ""
@@ -1842,7 +1842,7 @@ metrics:
   ## @param metrics.image.pullSecrets Specify docker-registry secret names as an array
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/mongodb-exporter
     tag: 0
     digest: ""

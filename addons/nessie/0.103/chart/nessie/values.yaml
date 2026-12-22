@@ -20,7 +20,7 @@ replicaCount: 2
 
 image:
   # -- The image repository to pull from.
-  repository: registry.drycc.cc/drycc-addons/nessie
+  repository: registry.mxcdp.com/drycc-addons/nessie
   # -- The image pull policy.
   pullPolicy: IfNotPresent
   # -- Overrides the image tag whose default is the chart version.

@@ -93,7 +93,7 @@ diagnosticMode:
 ## @param image.debug Enable image debug mode
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/spark
   tag: "3.4"
   digest: ""

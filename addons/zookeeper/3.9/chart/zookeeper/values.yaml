@@ -74,7 +74,7 @@ diagnosticMode:
 ## @param image.debug Specify if debug values should be set
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/zookeeper
   tag: "3.9"
   digest: ""
@@ -664,7 +664,7 @@ volumePermissions:
   ## @param volumePermissions.image.pullSecrets Init container volume-permissions image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: "bookworm"
     digest: ""

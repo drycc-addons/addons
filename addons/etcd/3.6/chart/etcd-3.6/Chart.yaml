@@ -4,7 +4,7 @@
 annotations:
   images: |
     - name: etcd
-      image: registry.drycc.cc/drycc-addons/etcd:3.6
+      image: registry.mxcdp.com/drycc-addons/etcd:3.6
     - name: base
       image: registry.drycc.cc/drycc/base:trixie
   licenses: Apache-2.0
@@ -13,7 +13,7 @@ apiVersion: v2
 appVersion: 3.6.6
 dependencies:
   - name: common
-    repository: oci://registry.drycc.cc/charts
+    repository: oci://registry.mxcdp.com/charts
     version: ~1.1.4
 description: etcd is a distributed key-value store designed to securely store data
   across a cluster. etcd is widely used in production on account of its reliability,

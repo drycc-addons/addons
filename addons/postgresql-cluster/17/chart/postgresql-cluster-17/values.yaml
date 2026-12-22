@@ -6,15 +6,15 @@ service:
   type: ClusterIP
 
 image:
-  # Image was built from registry.drycc.cc/drycc-addons/patroni:3.2
+  # Image was built from registry.mxcdp.com/drycc-addons/patroni:3.2
   # https://github.com/zalando/spilo/tree/master/postgres-appliance
-  repository: registry.drycc.cc/drycc-addons/postgresql-patroni
+  repository: registry.mxcdp.com/drycc-addons/postgresql-patroni
   tag: 17
   # IfNotPresent , Always
   pullPolicy: "IfNotPresent"
 
 logicalbackupImages:
-  repository: registry.drycc.cc/drycc-addons/postgresql-logicalbackup
+  repository: registry.mxcdp.com/drycc-addons/postgresql-logicalbackup
   tag: 17
   # IfNotPresent , Always
   pullPolicy: "IfNotPresent"
@@ -261,7 +261,7 @@ patroni:
 metrics:
   enabled: true
   image:
-    repository: registry.drycc.cc/drycc-addons/postgres-exporter
+    repository: registry.mxcdp.com/drycc-addons/postgres-exporter
     tag: "0"
     # IfNotPresent , Always
     pullPolicy: "IfNotPresent"

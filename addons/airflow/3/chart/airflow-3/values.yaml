@@ -92,7 +92,7 @@ diagnosticMode:
 ## @param image.pullSecrets Airflow image pull secrets
 ## @param image.debug Enable image debug mode
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/airflow
   tag: "3"
   digest: ""
@@ -2895,7 +2895,7 @@ metrics:
   ## @param metrics.image.pullSecrets StatsD exporter image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/statsd-exporter
     tag: "0"
     digest: ""

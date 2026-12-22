@@ -8,7 +8,7 @@ apiVersion: v2
 appVersion: "3.0.1"
 dependencies:
 - name: common
-  repository: oci://registry.drycc.cc/charts
+  repository: oci://registry.mxcdp.com/charts
   version: ~1.1.4
 description: Apache Airflow is a tool to express and execute workflows as directed acyclic graphs (DAGs). It includes utilities to schedule tasks, monitor task progress and handle task dependencies.
 home: https://bitnami.com

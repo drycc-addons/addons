@@ -83,7 +83,7 @@ diagnosticMode:
 ## @param image.debug Enable ClickHouse image debug mode
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/clickhouse
   tag: 26
   digest: ""

@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: "7"
 dependencies:
   - name: common
-    repository: oci://registry.drycc.cc/charts
+    repository: oci://registry.mxcdp.com/charts
     version: ~1.1.1
 description: Redis(R) is an open source, scalable, distributed in-memory cache for applications. It can be used to store and serve data in the form of strings, hashes, lists, sets and sorted sets.
 engine: gotpl

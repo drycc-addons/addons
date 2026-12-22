@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: 22.8.6
 dependencies:
   - name: common
-    repository: oci://registry.drycc.cc/charts
+    repository: oci://registry.mxcdp.com/charts
     tags:
       - drycc-common
     version: ~1.1.2

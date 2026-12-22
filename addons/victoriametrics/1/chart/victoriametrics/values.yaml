@@ -89,7 +89,7 @@ vmselect:
   ## @param vmselect.image.pullSecrets VictoriaMetrics Select image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/victoriametrics
     tag: 1
     digest: ""
@@ -712,7 +712,7 @@ vminsert:
   ## @param vminsert.image.pullSecrets VictoriaMetrics Insert image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/victoriametrics
     tag: 1
     digest: ""
@@ -1320,7 +1320,7 @@ vmstorage:
   ## @param vmstorage.image.pullSecrets VictoriaMetrics Storage image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/victoriametrics
     tag: 1
     digest: ""
@@ -1891,7 +1891,7 @@ vmauth:
     password: "admin"
 
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/victoriametrics
     tag: 1
     digest: ""
@@ -2519,7 +2519,7 @@ vmagent:
   ## @param vmagent.image.pullSecrets VictoriaMetrics Agent image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/victoriametrics
     tag: 1
     digest: ""
@@ -3094,7 +3094,7 @@ vmalert:
   ## @param vmalert.image.pullSecrets VictoriaMetrics Alert image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/victoriametrics
     tag: 1
     digest: ""
@@ -3628,7 +3628,7 @@ defaultInitContainers:
     ## @param defaultInitContainers.volumePermissions.image.pullSecrets OS Shell + Utility image pull secrets
     ##
     image:
-      registry: registry.drycc.cc
+      registry: registry.mxcdp.com
       repository: drycc-addons/victoriametrics
       tag: 1
       digest: ""

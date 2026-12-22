@@ -68,7 +68,7 @@ diagnosticMode:
 ## @param image.debug Enable image debug mode
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/redis-cluster
   ## Bitnami Redis&reg; image tag
   ## ref: https://github.com/bitnami/containers/tree/main/bitnami/redis#supported-tags-and-respective-dockerfile-links
@@ -353,7 +353,7 @@ volumePermissions:
   ## @param volumePermissions.image.pullSecrets Specify docker-registry secret names as an array
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: "bookworm"
     digest: ""
@@ -751,7 +751,7 @@ proxy:
   ## @param proxy.image.pullSecrets Specify docker-registry secret names as an array
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/redis-cluster
     tag: "7.0"
     digest: ""
@@ -929,7 +929,7 @@ metrics:
   ## @param metrics.image.pullSecrets Specify docker-registry secret names as an array
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/redis-exporter
     tag: "1"
     digest: ""
@@ -1091,7 +1091,7 @@ sysctlImage:
   ## @param sysctlImage.pullPolicy sysctlImage Init container pull policy
   ## @param sysctlImage.pullSecrets Specify docker-registry secret names as an array
   ##
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc/base
   tag: "bookworm"
   digest: ""

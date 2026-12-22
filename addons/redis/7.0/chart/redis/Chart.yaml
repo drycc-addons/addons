@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: "7"
 dependencies:
   - name: common
-    repository: oci://registry.drycc.cc/charts
+    repository: oci://registry.mxcdp.com/charts
     version: ~1.1.1
 description: Redis(TM) is an open source, advanced key-value store. It is often referred to as a data structure server since keys can contain strings, hashes, lists, sets and sorted sets.
 engine: gotpl

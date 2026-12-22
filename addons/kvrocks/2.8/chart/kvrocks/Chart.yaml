@@ -4,7 +4,7 @@ apiVersion: v2
 appVersion: "2"
 dependencies:
   - name: common
-    repository: oci://registry.drycc.cc/charts
+    repository: oci://registry.mxcdp.com/charts
     version: ~1.1.3
 description: Apache Kvrocks is a distributed key value NoSQL database that uses RocksDB as storage engine and is compatible with Redis protocol. Kvrocks intends to decrease the cost of memory and increase the capacity while compared to Redis. The design of replication and storage was inspired by rocksplicator and blackwidow.
 engine: gotpl

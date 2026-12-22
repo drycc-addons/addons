@@ -76,7 +76,7 @@ diagnosticMode:
 ## @param image.debug Specify if debug logs should be enabled
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/mysql
   tag: "8.0"
   digest: ""
@@ -577,7 +577,7 @@ cluster:
   name: cluster
 
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/mysql-shell
     tag: "8.0"
     digest: ""
@@ -658,7 +658,7 @@ volumePermissions:
   ## @param volumePermissions.image.pullSecrets Specify docker-registry secret names as an array
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: bookworm
     digest: ""
@@ -691,7 +691,7 @@ metrics:
   ## @param metrics.image.pullSecrets Specify docker-registry secret names as an array
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/mysqld-exporter
     tag: 0
     digest: ""

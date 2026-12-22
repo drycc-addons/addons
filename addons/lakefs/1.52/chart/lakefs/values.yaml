@@ -6,7 +6,7 @@ replicaCount: 1
 
 image:
   pullPolicy: IfNotPresent
-  repository: registry.drycc.cc/drycc-addons/lakefs
+  repository: registry.mxcdp.com/drycc-addons/lakefs
   tag: "1.52.0"
 nameOverride: ""
 fullnameOverride: ""

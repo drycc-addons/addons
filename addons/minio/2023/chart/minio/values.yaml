@@ -52,7 +52,7 @@ extraDeploy: []
 ## @param image.debug Specify if debug logs should be enabled
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/minio
   tag: "2023"
   ## Specify a imagePullPolicy
@@ -78,7 +78,7 @@ image:
 ## @param clientImage.tag MinIO&reg; Client image tag (immutable tags are recommended)
 ##
 clientImage:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/minio-client
   tag: "2023"
 ## @param mode MinIO&reg; server mode (`standalone` or `distributed`)
@@ -912,7 +912,7 @@ volumePermissions:
   ## @param volumePermissions.image.pullSecrets Specify docker-registry secret names as an array
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: "bookworm"
     pullPolicy: IfNotPresent
