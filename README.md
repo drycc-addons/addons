@@ -1,6 +1,6 @@
 # Addons
 
-[![Build Status](https://woodpecker.drycc.cc/api/badges/60/status.svg)](https://woodpecker.drycc.cc/drycc-addons/addons)
+[![Build Status](https://woodpecker.drycc.dev/api/badges/60/status.svg)](https://woodpecker.drycc.dev/drycc-addons/addons)
 
 ## Overview
 

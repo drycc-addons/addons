@@ -6,7 +6,7 @@ annotations:
     - name: etcd
       image: registry.mxcdp.com/drycc-addons/etcd:3.6
     - name: base
-      image: registry.drycc.cc/drycc/base:trixie
+      image: registry.drycc.dev/drycc/base:trixie
   licenses: Apache-2.0
   tanzuCategory: service
 apiVersion: v2

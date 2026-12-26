@@ -15,7 +15,7 @@ keywords:
   - keyvalue
   - database
 maintainers:
-  - email: drycc@drycc.cc
+  - email: drycc@drycc.dev
     name: drycc
 name: kvrocks
 sources:

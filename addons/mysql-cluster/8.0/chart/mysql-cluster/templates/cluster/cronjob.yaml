@@ -29,7 +29,7 @@ spec:
           restartPolicy: OnFailure
           initContainers:
             - name: backup-wait
-              image: registry.drycc.cc/drycc/python-dev:latest
+              image: registry.drycc.dev/drycc/python-dev:latest
               imagePullPolicy: {{ .Values.image.pullPolicy | quote }}
               args:
               - netcat
