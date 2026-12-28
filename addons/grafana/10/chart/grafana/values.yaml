@@ -52,7 +52,7 @@ commonAnnotations: {}
 ## @param image.pullSecrets Grafana image pull secrets
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/grafana
   tag: 10
   digest: ""

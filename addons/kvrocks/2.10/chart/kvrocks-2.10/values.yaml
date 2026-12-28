@@ -76,7 +76,7 @@ diagnosticMode:
 ## @param image.debug Enable image debug mode
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/kvrocks
   tag: "2.10"
   ## Specify a imagePullPolicy
@@ -887,7 +887,7 @@ sentinel:
   ##
   ## todo: support both of amd64 and arm64
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/redis-sentinel
     tag: "7.0"
     ## Specify a imagePullPolicy
@@ -1160,7 +1160,7 @@ proxy:
   ##
   ## todo: support both of amd64 and arm64
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/redis-sentinel
     tag: "7.0"
     ## Specify a imagePullPolicy
@@ -1388,7 +1388,7 @@ metrics:
   ##
   ## todo: support both of amd64 and arm64
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/kvrocks
     tag: "2.10"
     pullPolicy: IfNotPresent
@@ -1581,7 +1581,7 @@ volumePermissions:
   ## @param volumePermissions.image.pullSecrets Bitnami Shell image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: "bookworm"
     pullPolicy: IfNotPresent
@@ -1627,7 +1627,7 @@ sysctl:
   ## @param sysctl.image.pullSecrets Bitnami Shell image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: "bookworm"
     pullPolicy: IfNotPresent

@@ -27,7 +27,7 @@ spec:
           - {{ include "mysql.primary.fullname" . }}.{{ include "common.names.namespace" . }}.svc.cluster.local
       initContainers:
         - name: init-wait
-          image: registry.drycc.cc/drycc/python-dev:latest
+          image: registry.drycc.dev/drycc/python-dev:latest
           imagePullPolicy: {{ .Values.image.pullPolicy | quote }}
           args:
           - netcat

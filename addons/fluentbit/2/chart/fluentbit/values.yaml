@@ -64,7 +64,7 @@ diagnosticMode:
     - infinity
 
 ## Drycc deployment image
-## ref: https://registry.drycc.cc/drycc-addons/fluentbit/tags/
+## ref: https://registry.mxcdp.com/drycc-addons/fluentbit/tags/
 ## @param deployment.image.registry deployment image registry
 ## @param deployment.image.repository deployment image repository
 ## @skip deployment.image.tag deployment image tag (immutable tags are recommended)
@@ -74,7 +74,7 @@ diagnosticMode:
 ## @param deployment.image.debug Enable deployment image debug mode
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/fluentbit
   tag: 2
   digest: ""
@@ -109,7 +109,7 @@ reloader:
   ## pullSecrets:
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/config-reloader
     tag: "0"
     digest: ""

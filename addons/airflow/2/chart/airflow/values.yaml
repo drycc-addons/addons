@@ -122,7 +122,7 @@ dags:
   ## @param dags.image.pullSecrets Init container load-dags image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: "bookworm"
     digest: ""
@@ -189,7 +189,7 @@ web:
   ## @param web.image.pullSecrets Airflow image pull secrets
   ## @param web.image.debug Enable image debug mode
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/airflow
     tag: 2
     digest: ""
@@ -457,7 +457,7 @@ scheduler:
   ## @param scheduler.image.debug Enable image debug mode
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/airflow
     tag: 2
     digest: ""
@@ -671,7 +671,7 @@ worker:
   ## @param worker.image.debug Enable image debug mode
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/airflow
     tag: 2
     digest: ""
@@ -1002,7 +1002,7 @@ git:
   ## @param git.image.pullSecrets Git image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/git
     tag: 2
     digest: ""
@@ -1367,7 +1367,7 @@ rbac:
 statsd:
   enabled: false
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/statsd-exporter
     tag: "0"
     digest: ""

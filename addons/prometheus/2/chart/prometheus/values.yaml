@@ -82,7 +82,7 @@ ingress:
 alertmanager:
   enabled: false
   image: 
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/alertmanager
     tag: "0"
     digest: ""
@@ -586,7 +586,7 @@ server:
   username: admin
   password: admin
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc-addons/prometheus
     tag: "2"
     digest: ""
@@ -1555,7 +1555,7 @@ volumePermissions:
   ## @param volumePermissions.image.pullSecrets OS Shell + Utility image pull secrets
   ##
   image:
-    registry: registry.drycc.cc
+    registry: registry.mxcdp.com
     repository: drycc/base
     tag: bookworm
     digest: ""
@@ -1601,7 +1601,7 @@ configmapReload:
     ## configmap-reload container image
     ##
     image:
-      repository: registry.drycc.cc/drycc-addons/configmap-reload
+      repository: registry.mxcdp.com/drycc-addons/configmap-reload
       tag: 0
       pullPolicy: IfNotPresent
 

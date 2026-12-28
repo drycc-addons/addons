@@ -95,7 +95,7 @@ serviceBindings:
 ## @param image.debug Specify if debug values should be set
 ##
 image:
-  registry: registry.drycc.cc
+  registry: registry.mxcdp.com
   repository: drycc-addons/kafka
   tag: "4.2"
   digest: ""
@@ -486,7 +486,7 @@ defaultInitContainers:
     ## @param defaultInitContainers.volumePermissions.image.pullSecrets "volume-permissions" init-containers' image pull secrets
     ##
     image:
-      registry: registry.drycc.cc
+      registry: registry.mxcdp.com
       repository: drycc/base
       tag: trixie
       digest: ""
@@ -607,7 +607,7 @@ defaultInitContainers:
     ## @param defaultInitContainers.autoDiscovery.image.pullSecrets "auto-discovery" init-containers' image pull secrets
     ##
     image:
-      registry: registry.drycc.cc
+      registry: registry.mxcdp.com
       repository: drycc-addons/kubectl
       tag: "1.27"
       digest: ""
@@ -2005,7 +2005,7 @@ metrics:
     ## @param metrics.jmx.image.pullSecrets Specify docker-registry secret names as an array
     ##
     image:
-      registry: registry.drycc.cc
+      registry: registry.mxcdp.com
       repository: drycc-addons/jmx-exporter
       tag: "1"
       digest: ""
