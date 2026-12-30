@@ -1,0 +1,6 @@
+name: "standard-2c6g64"
+id: a1375769-a729-4ddc-8712-71e6ba9de921
+description: "Opensearch standard-2c6g64 plan which limit resources 2 cores 6Gi memory and persistence size 64Gi."
+displayName: "standard-2c6g64"
+bindable: true
+maximum_polling_duration: 1800

@@ -1,0 +1,6 @@
+name: "standard-4c16g512"
+id: 3a4d79c9-cebd-4a62-a269-494d37a6ab52
+description: "Opensearch standard-4c16g512 plan which limit resources 4 cores 16Gi memory and persistence size 512Gi."
+displayName: "standard-4c16g512"
+bindable: true
+maximum_polling_duration: 1800

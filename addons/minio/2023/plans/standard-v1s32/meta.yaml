@@ -1,0 +1,6 @@
+name: "standard-v1s32"
+id: c6701e05-24c6-4ee2-b1cd-7226ffc32ec7
+description: "Minio standard-v1s32 plan which limit 1 nodes, each size 32G."
+displayName: "standard-v1s32"
+bindable: true
+maximum_polling_duration: 1800

@@ -1,0 +1,6 @@
+name: "standard-8c32g1024"
+id: 73ddd8d2-c9a8-44bf-a423-ab45450209bf
+description: "Opensearch standard-8c32g1024 plan which limit resources 8 cores 32Gi memory and persistence size 1Ti."
+displayName: "standard-8c32g1024"
+bindable: true
+maximum_polling_duration: 1800

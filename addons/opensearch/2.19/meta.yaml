@@ -1,0 +1,78 @@
+name: "opensearch-2.19"
+version: "2.19"
+id: 8d0d9ae0-02b1-4f55-ae3c-e2d48eccf901
+description: "opensearch-2.19."
+displayName: "opensearch-2.19"
+metadata:
+  displayName: "opensearch"
+  provider:
+    name: drycc
+    supportURL: https://opensearch.org/
+  documentationURL: https://github.com/drycc-addons/containers/tree/main/containers/opensearch
+tags: opensearch
+bindable: true
+instances_retrievable: true
+bindings_retrievable: true
+plan_updateable: true
+allow_parameters:
+- name: "extraConfig"
+  required: false
+  description: "extraConfig config for values.yaml"
+- name: "plugins"
+  required: false
+  description: "plugins config for values.yaml"
+- name: "config"
+  required: false
+  description: "opensearch configuration for values.yaml"
+- name: "master.nodeSelector"
+  required: false
+  description: "master nodeSelector config for values.yaml"
+- name: "master.networkPolicy.allowNamespaces"
+  required: false
+  description: "master networkPolicy allowNamespaces config for values.yaml"
+- name: "master.persistence"
+  required: false
+  description: "master persistence config for values.yaml"
+- name: "ingest.nodeSelector"
+  required: false
+  description: "ingest nodeSelector config for values.yaml"
+- name: "ingest.networkPolicy.allowNamespaces"
+  required: false
+  description: "ingest networkPolicy allowNamespaces config for values.yaml"
+- name: "data.nodeSelector"
+  required: false
+  description: "data nodeSelector config for values.yaml"
+- name: "data.networkPolicy.allowNamespaces"
+  required: false
+  description: "data networkPolicy allowNamespaces config for values.yaml"
+- name: "coordinating.nodeSelector"
+  required: false
+  description: "coordinating nodeSelector config for values.yaml"
+- name: "coordinating.networkPolicy.allowNamespaces"
+  required: false
+  description: "coordinating networkPolicy allowNamespaces config for values.yaml"
+- name: "dashboards.nodeSelector"
+  required: false
+  description: "dashboards nodeSelector config for values.yaml"
+- name: "dashboards.networkPolicy.allowNamespaces"
+  required: false
+  description: "dashboards networkPolicy allowNamespaces config for values.yaml"
+- name: "service.externalTrafficPolicy"
+  required: false
+  description: "service externalTrafficPolicy config for values.yaml"
+- name: "service.type"
+  required: false
+  description: "service type config for values.yaml"
+- name: "dashboards.service.type"
+  required: false
+  description: "dashboards service type config for values.yaml"
+- name: "dashboards.service.externalTrafficPolicy"
+  required: false
+  description: "dashboards service externalTrafficPolicy config for values.yaml"
+- name: "dashboards.password"
+  required: false
+  description: "dashboards password config for values.yaml"
+- name: "security"
+  required: false
+  description: "security config for values.yaml"
+archive: false
